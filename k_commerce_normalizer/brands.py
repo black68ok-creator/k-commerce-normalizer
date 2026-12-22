@@ -1,0 +1,135 @@
+"""Curated dictionary of popular K-Beauty & Korean consumer brands.
+
+Each entry: (Korean name, English brand name, [aliases...]).
+Aliases are matched case-insensitively in titles as well.
+"""
+
+BRANDS: list[tuple[str, str, list[str]]] = [
+    ("라운드랩", "Round Lab", ["round lab", "roundlab"]),
+    ("조선미녀", "Beauty of Joseon", ["beauty of joseon"]),
+    ("토리든", "Torriden", ["torriden"]),
+    ("설화수", "Sulwhasoo", ["sulwhasoo"]),
+    ("아누아", "Anua", ["anua"]),
+    ("메디힐", "Mediheal", ["mediheal"]),
+    ("코스알엑스", "COSRX", ["cosrx", "코스알엑스"]),
+    ("이니스프리", "Innisfree", ["innisfree"]),
+    ("라네즈", "Laneige", ["laneige"]),
+    ("닥터지", "Dr.G", ["dr.g", "dr g"]),
+    ("달바", "d'Alba", ["dalba", "d'alba"]),
+    ("넘버즈인", "numbuzin", ["numbuzin"]),
+    ("스킨푸드", "SKINFOOD", ["skinfood"]),
+    ("미샤", "MISSHA", ["missha"]),
+    ("에뛰드", "ETUDE", ["etude", "에뛰드하우스"]),
+    ("클리오", "CLIO", ["clio"]),
+    ("롬앤", "rom&nd", ["rom&nd", "romand"]),
+    ("헤라", "HERA", ["hera"]),
+    ("아이오페", "IOPE", ["iope"]),
+    ("마몽드", "Mamonde", ["mamonde"]),
+    ("프리메라", "primera", ["primera"]),
+    ("한율", "HANYUL", ["hanyul"]),
+    ("오휘", "O HUI", ["ohui", "o hui"]),
+    ("숨37", "su:m37", ["sum37", "su:m37"]),
+    ("더후", "The History of Whoo", ["history of whoo", "더 후"]),
+    ("구달", "goodal", ["goodal"]),
+    ("아비브", "Abib", ["abib"]),
+    ("비플레인", "beplain", ["beplain"]),
+    ("바이오던스", "Biodance", ["biodance"]),
+    ("메디큐브", "medicube", ["medicube"]),
+    ("에스트라", "AESTURA", ["aestura"]),
+    ("일리윤", "ILLIYOON", ["illiyoon"]),
+    ("마녀공장", "ma:nyo", ["manyo", "마녀공장"]),
+    ("스킨1004", "SKIN1004", ["skin1004"]),
+    ("티르티르", "TIRTIR", ["tirtir"]),
+    ("퓌", "fwee", ["fwee"]),
+    ("어뮤즈", "AMUSE", ["amuse"]),
+    ("힌스", "hince", ["hince"]),
+    ("데이지크", "dasique", ["dasique"]),
+    ("페리페라", "peripera", ["peripera"]),
+    ("바닐라코", "BANILA CO", ["banila co", "바닐라코"]),
+    ("네이처리퍼블릭", "NATURE REPUBLIC", ["nature republic"]),
+    ("토니모리", "TONYMOLY", ["tonymoly"]),
+    ("더페이스샵", "THE FACE SHOP", ["the face shop", "더 페이스샵"]),
+    ("홀리카홀리카", "Holika Holika", ["holika holika"]),
+    ("더샘", "the SAEM", ["the saem"]),
+    ("이즈앤트리", "isntree", ["isntree"]),
+    ("믹순", "mixsoon", ["mixsoon"]),
+    ("아렌시아", "Arencia", ["arencia"]),
+    ("웰라쥬", "Wellage", ["wellage"]),
+    ("파티온", "FATION", ["fation"]),
+    ("닥터자르트", "Dr.Jart+", ["dr.jart", "dr jart"]),
+    ("셀퓨전씨", "Cell Fusion C", ["cell fusion c"]),
+    ("아이소이", "ISOI", ["isoi"]),
+    ("헤이미쉬", "heimish", ["heimish"]),
+    ("빌리프", "belif", ["belif"]),
+    ("비욘드", "BEYOND", ["beyond"]),
+    ("려", "RYO", ["ryo"]),
+    ("미쟝센", "Mise-en-scene", ["mise en scene", "mise-en-scene"]),
+    ("해피바스", "Happy Bath", ["happy bath"]),
+    ("온더바디", "On The Body", ["on the body"]),
+    ("피지오겔", "Physiogel", ["physiogel"]),
+    ("아토팜", "Atopalm", ["atopalm"]),
+    ("제로이드", "ZEROID", ["zeroid"]),
+    ("리얼베리어", "Real Barrier", ["real barrier"]),
+    ("센텔리안24", "Centellian24", ["centellian24", "센텔리안"]),
+    ("정샘물", "JUNGSAEMMOOL", ["jungsaemmool"]),
+    ("에스쁘아", "espoir", ["espoir"]),
+    ("웨이크메이크", "WAKEMAKE", ["wakemake"]),
+    ("릴리바이레드", "lilybyred", ["lilybyred"]),
+    ("투쿨포스쿨", "too cool for school", ["too cool for school"]),
+    ("식물나라", "Shingmulnara", ["shingmulnara"]),
+    ("브링그린", "bringgreen", ["bringgreen", "bring green"]),
+    ("코스노리", "COSNORI", ["cosnori"]),
+    ("이니스프리", "Innisfree", []),
+    ("농심", "Nongshim", ["nongshim"]),
+    ("오뚜기", "Ottogi", ["ottogi"]),
+    ("삼양", "Samyang", ["samyang"]),
+    ("오리온", "Orion", ["orion"]),
+    ("풀무원", "Pulmuone", ["pulmuone"]),
+    ("비비고", "bibigo", ["bibigo"]),
+    ("햇반", "Hetbahn", ["hetbahn"]),
+    ("동원", "Dongwon", ["dongwon"]),
+    ("빙그레", "Binggrae", ["binggrae"]),
+    ("종근당", "Chong Kun Dang", ["ckd", "종근당건강"]),
+    ("고려은단", "KOREA EUNDAN", ["korea eundan"]),
+    ("락토핏", "LACTO-FIT", ["lacto-fit", "lactofit"]),
+    ("종근당건강", "Chong Kun Dang Health", []),
+    ("동아제약", "Dong-A Pharmaceutical", ["dong-a"]),
+    ("유한양행", "Yuhan", ["yuhan"]),
+    ("닥터포헤어", "Dr.FORHAIR", ["dr.forhair"]),
+    ("보다나", "VODANA", ["vodana"]),
+    ("퓌르", "Pure", []),
+    ("아임프롬", "I'm from", ["i'm from"]),
+    ("구달청귤", "goodal", []),
+    ("리쥬란", "REJURAN", ["rejuran"]),
+    ("파티마", "Fatima", []),
+    ("에이지투웨니스", "AGE20's", ["age20"]),
+    ("메디안", "Median", ["median"]),
+    ("페리오", "Perioe", ["perioe"]),
+    ("케라시스", "Kerasys", ["kerasys"]),
+    ("엘라스틴", "Elastine", ["elastine"]),
+    ("스킨앤랩", "SKIN&LAB", ["skin&lab"]),
+    ("클레어스", "Dear, Klairs", ["klairs", "디어클레어스"]),
+    ("아이레놀", "EYERENOL", []),
+    ("구달", "goodal", []),
+    ("VT코스메틱", "VT Cosmetics", ["vt cosmetics"]),
+    ("아누아어성초", "Anua", []),
+    ("마녀공장", "ma:nyo", []),
+]
+
+# Deduplicate by Korean name, dropping overly ambiguous very short generic names.
+_seen: set[str] = set()
+_clean: list[tuple[str, str, list[str]]] = []
+for ko, en, aliases in BRANDS:
+    if ko in _seen or ko in {"퓌르", "파티마", "아이레놀"}:
+        continue
+    _seen.add(ko)
+    _clean.append((ko, en, aliases))
+BRANDS = _clean + [("VT", "VT Cosmetics", ["vt"]), ("3CE", "3CE", ["3ce"]), ("SNP", "SNP", ["snp"])]
+
+# Build lookup sorted by longest key first.
+BRAND_INDEX: list[tuple[str, str, str]] = []  # (match_key_lower, ko, en)
+for ko, en, aliases in BRANDS:
+    BRAND_INDEX.append((ko.lower(), ko, en))
+    for a in aliases:
+        BRAND_INDEX.append((a.lower(), ko, en))
+BRAND_INDEX.sort(key=lambda x: len(x[0]), reverse=True)

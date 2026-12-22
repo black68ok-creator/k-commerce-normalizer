@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "k-commerce-product-name-normalizer",
+  "title": "K-Commerce Product Name Normalizer",
+  "description": "Turn messy Korean e-commerce / K-Beauty product titles into structured JSON: brand (KO/EN), clean name, English SEO title, promo tags, volumes, pack count, refills/freebies, total volume and unit price per 100ml/100g.",
+  "version": "0.1",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

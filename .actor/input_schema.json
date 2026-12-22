@@ -1,0 +1,20 @@
+{
+  "title": "K-Commerce Product Name Normalizer input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "items": {
+      "title": "Products",
+      "type": "array",
+      "description": "Up to 500 items: {\"title\": \"...\", \"price_krw\": 18000}. Only user-supplied titles are processed; nothing is scraped.",
+      "editor": "json",
+      "prefill": [{"title": "[단독기획] 라운드랩 독도 토너 500ml+200ml 증정 (1+1)", "price_krw": 18000}]
+    },
+    "titles": {
+      "title": "Titles (simple list)",
+      "type": "array",
+      "description": "Optional plain list of product titles without prices.",
+      "editor": "stringList"
+    }
+  }
+}
