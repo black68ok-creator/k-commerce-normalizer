@@ -148,3 +148,9 @@ tests/             pytest suite (110+ realistic cases + API/MCP tests)
 .actor/            Apify actor config
 Dockerfile
 ~~~
+
+<!-- gumroad-store-links -->
+## Related kits on Gumroad / 관련 Gumroad 키트
+
+- **The 2026 AI Agent Economy Playbook** ($19): monetization, distribution, and agent customers — [apricotgeranium.gumroad.com/l/wtrmjv](https://apricotgeranium.gumroad.com/l/wtrmjv)
+- **All products / 전체 상품**: [apricotgeranium.gumroad.com](https://apricotgeranium.gumroad.com)
